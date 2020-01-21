@@ -1,1 +1,6 @@
 Code of Conduct:
+
+1. Communicate regularly within the Whats-app group chat.
+2. Notify the team via group chat if you are not going to be in attendance.
+3. Attend stand ups if you have agreed that the time is suitable.
+4. If a member is not contributing then they will be reported at the next review.
